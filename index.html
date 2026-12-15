@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magia Tlenu Lublin · komora hiperbaryczna i inhalacja wodorem</title>
+<meta name="description" content="Magia Tlenu w Lublinie, ul. Staszica 20: jednoosobowa komora hiperbaryczna (1,3 ATA, sesja 60 min), inhalacja wodorem, okulary wodorowe, wypożyczenie generatora wodoru i vouchery na prezent. Pn–pt 10–20, sb 10–14, tel. 571 401 420.">
+<!-- Projekt koncepcyjny: strona nie powinna trafić do wyszukiwarek, dopóki firma jej nie zaakceptuje. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7f5f0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Magia Tlenu · dla zdrowia i urody · Lublin">
+<meta property="og:description" content="Komora hiperbaryczna i inhalacja wodorem przy ul. Staszica 20 w Lublinie. Godzina spokoju tylko dla Ciebie. Vouchery na prezent.">
+<!-- og:image musi być pełnym adresem. Po wybraniu domeny podmień https://example.com na docelowy adres strony. -->
+<meta property="og:image" content="https://example.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className+=" js"</script>
+<link rel="preload" href="assets/fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Cormorant";font-style:normal;font-weight:500 600;font-display:swap;src:url(assets/fonts/cormorant-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant";font-style:normal;font-weight:500 600;font-display:swap;src:url(assets/fonts/cormorant-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --bg:#fbfaf7;--milk:#f3f7f8;--mist:#e3eff3;--mist2:#cfe3ea;--blue:#3f7489;--blue-d:#2c5566;
+  --sage:#a9bfae;--sage-l:#e6eee7;--sage-d:#4a6652;--gold:#c2a067;--gold-l:#f3eadb;--gold-d:#7d6026;
+  --ink:#1f3038;--muted:#4d5f66;--line:#dde6e8;--white:#fff;
+  --serif:"Cormorant","Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:22px;--shadow:0 1px 2px rgba(31,48,56,.04),0 12px 32px -12px rgba(31,48,56,.14);
+  --wrap:min(1160px,100% - 40px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:var(--blue-d)}
+a:hover{color:var(--ink)}
+h1,h2,h3{font-variant-numeric:lining-nums;font-family:var(--serif);font-weight:600;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em;color:var(--ink)}
+h2{font-size:clamp(2.1rem,1.4rem + 2.6vw,3.2rem)}
+h3{font-size:1.6rem}
+p{margin:0 0 1em}
+.wrap{width:var(--wrap);margin-inline:auto}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:100}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.eyebrow{display:inline-block;font:600 .78rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);margin-bottom:14px}
+.lead{font-size:1.125rem;color:var(--muted);max-width:60ch}
+.tbc{color:var(--gold-d);text-decoration:none;cursor:help;font-weight:700;margin-left:1px}
+
+
+/* Pasek projektu + nagłówek */
+.top{position:sticky;top:0;z-index:50}
+.demo-bar{background:var(--ink);color:#eef4f5;text-align:center;font:500 clamp(10.5px,2.9vw,13px)/1 var(--sans);padding:7px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em}
+.demo-bar b{color:#f0d9a8;font-weight:600}
+.head{background:#fbfaf7;border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);line-height:1;margin-right:auto}
+.logo b{font:600 1.75rem/1 var(--serif);letter-spacing:.01em}
+.logo span{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d);margin-top:5px}
+.nav{display:none;gap:22px}
+.nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.nav a:hover{color:var(--blue)}
+.head-tel{font-weight:600;text-decoration:none;color:var(--blue-d);white-space:nowrap;display:flex;align-items:center;gap:6px;font-size:.98rem;padding:10px 0}
+.head .btn{display:none}
+@media (min-width:1000px){.nav{display:flex}.head .btn{display:inline-flex}}
+
+/* Przyciski */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;font:600 1rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.btn-p{background:var(--blue-d);color:#fff}
+.btn-p:hover{background:var(--ink);color:#fff}
+.btn-g{background:var(--gold-l);color:#5e4718;border-color:#e3d1b0}
+.btn-g:hover{background:#ecdcc0;color:#4a370f}
+.btn-o{background:transparent;color:var(--blue-d);border-color:var(--mist2)}
+.btn-o:hover{border-color:var(--blue);color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 85% 10%,#dcecf1 0,rgba(220,236,241,0) 60%),radial-gradient(90% 70% at 0% 100%,var(--sage-l) 0,rgba(230,238,231,0) 60%),var(--bg);padding:48px 0 56px}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:36px;align-items:center}
+.hero h1{font-size:clamp(3.4rem,2rem + 6vw,6.2rem);font-weight:500;line-height:.95;margin-bottom:.2em}
+.hero h1 em{display:block;font-style:normal;font-size:.34em;font-family:var(--sans);font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-d);margin-top:16px;line-height:1.3}
+.hero .lead{font-size:clamp(1.1rem,1rem + .4vw,1.3rem);margin:18px 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
+.facts li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.95rem}
+.facts svg{width:18px;height:18px;color:var(--sage-d);flex:none}
+.facts a{font-weight:600;text-decoration:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;max-width:520px;width:100%;margin-inline:auto}
+.hero-art img{display:block;width:100%;height:auto}
+.pause{margin-top:22px;background:none;border:0;padding:8px 0;font:500 .88rem/1 var(--sans);color:var(--muted);cursor:pointer;display:none;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:3px}
+.js .pause{display:inline-flex}
+.pause svg{width:16px;height:16px}
+@media (min-width:900px){.hero{padding:72px 0 88px}.hero .wrap{grid-template-columns:1.05fr .95fr}}
+
+/* Bąbelki */
+.bubbles{position:absolute;inset:0;pointer-events:none;z-index:0}
+.bubbles i{position:absolute;bottom:-40px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 18%,rgba(255,255,255,.35) 32%,rgba(159,200,214,.28) 70%,rgba(159,200,214,.55) 100%);border:1px solid rgba(255,255,255,.7);opacity:.85}
+.go .bubbles i{animation:rise var(--d) linear var(--t) infinite}
+.go .hero-art .float{animation:float 9s ease-in-out infinite}
+.still .bubbles i,.still .float{animation-play-state:paused!important}
+@keyframes rise{0%{transform:translate(0,0)}50%{transform:translate(18px,-50vh)}100%{transform:translate(-6px,-105vh)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.go .bubbles i,.go .hero-art .float{animation:none}.js .pause{display:none}html{scroll-behavior:auto}}
+
+/* Sekcje */
+section{padding:76px 0}
+.sec-head{max-width:720px;margin-bottom:38px}
+.alt{background:var(--milk)}
+.grid{display:grid;gap:18px}
+@media (min-width:700px){.g2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.svc{display:flex;flex-direction:column}
+.svc .ico{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin-bottom:18px;background:var(--mist)}
+.svc:nth-child(2) .ico{background:var(--sage-l)}
+.svc:nth-child(3) .ico{background:var(--gold-l)}
+.svc:nth-child(4) .ico{background:#ebeff6}
+.svc .ico svg{width:38px;height:38px}
+.svc h3{font-size:1.55rem}
+.svc p{color:var(--muted);font-size:.98rem}
+.svc .from{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);font-size:.92rem;color:var(--muted)}
+.svc .from b{color:var(--ink);font-size:1.05rem}
+
+/* Zdjęcia - miejsca */
+.photos{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:26px}
+.ph{aspect-ratio:4/3;border-radius:18px;border:1.5px dashed #b8ccd2;background:repeating-linear-gradient(135deg,rgba(255,255,255,.6) 0 12px,rgba(227,239,243,.6) 12px 24px),var(--milk);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.9rem;padding:14px}
+.ph svg{width:28px;height:28px;margin:0 auto 6px;color:var(--blue)}
+.ph:first-child{grid-column:1/-1;aspect-ratio:16/7}
+@media (min-width:900px){.photos{grid-template-columns:2fr 1fr 1fr}.ph:first-child{grid-column:auto;aspect-ratio:auto;grid-row:span 1}}
+
+/* Cennik */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tabs a{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem}
+.tabs a:hover{border-color:var(--blue)}
+.price-group{margin-bottom:54px}
+.price-group:last-child{margin-bottom:0}
+.price-group h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:2rem;margin-bottom:6px}
+.price-group h3 small{font:500 .9rem/1 var(--sans);color:var(--muted)}
+.price-note{color:var(--muted);font-size:.95rem;margin-bottom:22px}
+.prices{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr))}
+@media (max-width:599px){.pc{padding:24px 14px 16px}.pc .amt{font-size:2.3rem}.pc .badge{left:12px;font-size:.64rem;letter-spacing:.04em;white-space:nowrap}.pc .btn{padding:10px 8px}}
+.pc{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px 22px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.pc .name{font:600 .76rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d);margin:0 0 8px}
+.pc .qty{font:600 1.5rem/1.1 var(--serif);font-variant-numeric:lining-nums;margin:0 0 14px}
+.pc .amt{font:600 2.7rem/1 var(--serif);font-variant-numeric:lining-nums;color:var(--ink);margin:0;white-space:nowrap}
+.pc .amt span{font:500 1rem/1 var(--sans);color:var(--muted);margin-left:4px}
+.pc .per{margin:8px 0 18px;font-size:.93rem;color:var(--muted)}
+.pc .per b{color:var(--blue-d)}
+.pc .btn{margin-top:auto;min-height:44px;padding:10px 18px;font-size:.95rem}
+.pc.pop{border:2px solid var(--gold);background:linear-gradient(180deg,#fffdf8,#fff 50%);box-shadow:0 18px 40px -16px rgba(125,96,38,.35)}
+.pc .badge{position:absolute;top:-13px;left:22px;background:var(--gold-d);color:#fff;font:600 .74rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+.extras{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:.95rem;color:var(--muted)}
+.extras span{display:flex;gap:8px;align-items:center}
+.extras svg{width:16px;height:16px;color:var(--sage-d);flex:none}
+
+/* Kroki */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:18px}
+@media (min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:64px 22px 22px;box-shadow:var(--shadow)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:20px;left:22px;width:34px;height:34px;border-radius:50%;background:var(--mist);color:var(--blue-d);display:grid;place-items:center;font:600 1.1rem/1 var(--serif)}
+.steps h3{font-size:1.4rem}
+.steps p{color:var(--muted);font-size:.97rem;margin:0}
+
+/* Przeciwwskazania */
+.contra{display:grid;gap:26px;align-items:start}
+@media (min-width:900px){.contra{grid-template-columns:1fr 1.2fr}}
+.contra ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:560px){.contra ul{grid-template-columns:1fr 1fr}}
+.contra li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 40px;position:relative;font-size:.97rem}
+.contra li::before{content:"";position:absolute;left:15px;top:19px;width:10px;height:10px;border-radius:50%;border:2px solid var(--gold)}
+.contra li.wide{grid-column:1/-1}
+.doc{margin-top:18px;background:var(--gold-l);border-radius:16px;padding:16px 18px;display:flex;gap:12px;align-items:flex-start;color:#4a370f}
+.doc svg{width:24px;height:24px;flex:none;margin-top:2px}
+
+/* Opinie */
+.reviews{display:grid;gap:16px}
+@media (min-width:900px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.rv-ph,.rv-ph:first-child{aspect-ratio:auto;min-height:150px;grid-column:auto}
+.rv-ph svg{color:#b7850f}
+.rv{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.rv-top{display:flex;align-items:center;gap:12px}
+.rv-av{width:42px;height:42px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.rv figcaption b{display:block;font-size:.98rem}
+.rv figcaption small{color:var(--muted);font-size:.82rem}
+.rv-tag{margin-left:auto;align-self:flex-start;background:#fff7e6;border:1px solid #ecd9ad;color:#5a420f;font:600 .7rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px}
+.rv .stars{display:flex;gap:3px;color:#b7850f}
+.rv .stars svg{width:18px;height:18px}
+.rv blockquote{margin:0;color:var(--ink);font-size:.98rem}
+.rv blockquote p{margin:0}
+
+/* Voucher */
+.voucher{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.voucher{grid-template-columns:1.1fr .9fr}}
+.voucher-art{max-width:560px;width:100%;margin-inline:auto;filter:drop-shadow(0 24px 36px rgba(125,96,38,.22))}
+.vlist{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}
+.vlist li{display:flex;gap:10px;align-items:flex-start}
+.vlist svg{width:20px;height:20px;color:var(--gold-d);flex:none;margin-top:4px}
+.season{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #ead9bb;color:var(--gold-d);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;margin-bottom:16px}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 22px;font-weight:600;position:relative;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:12px;height:12px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details>div{padding:0 22px 18px;color:var(--muted)}
+.faq details>div p:last-child{margin:0}
+
+/* Dojazd */
+.visit{display:grid;gap:26px;align-items:stretch}
+@media (min-width:900px){.visit{grid-template-columns:1fr 1fr}}
+.map-art{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#eef3f1;min-height:260px;position:relative}
+.map-art svg{width:100%;height:100%;object-fit:cover}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:1rem}
+.hours th,.hours td{padding:10px 0;border-bottom:1px solid var(--line);text-align:left}
+.hours th{font-weight:500;color:var(--muted)}
+.hours td{text-align:right;font-weight:600}
+.addr{font:600 1.7rem/1.2 var(--serif);font-variant-numeric:lining-nums;margin:0 0 4px}
+
+/* Umów sesję */
+.book{display:grid;gap:28px;align-items:start}
+@media (min-width:960px){.book{grid-template-columns:.9fr 1.1fr}}
+.calls{display:grid;gap:12px;margin:22px 0}
+.call{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);min-height:64px}
+.call:hover{border-color:var(--blue);color:var(--ink)}
+.call .ci{width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;flex:none;color:var(--blue-d)}
+.call .ci svg{width:22px;height:22px}
+.call b{display:block;font-size:1.15rem}
+.call small{color:var(--muted);font-size:.88rem}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.demo-note{display:flex;gap:10px;align-items:flex-start;background:#fff7e6;border:1px solid #ecd9ad;color:#5a420f;border-radius:14px;padding:12px 14px;font-size:.93rem;margin-bottom:20px}
+.demo-note svg{width:20px;height:20px;flex:none;margin-top:1px}
+.fgrid{display:grid;gap:14px}
+@media (min-width:600px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .full{grid-column:1/-1}}
+label{display:block;font-weight:600;font-size:.93rem;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1.5px solid #c7d4d8;border-radius:12px;padding:12px 14px;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(63,116,137,.2)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem;color:var(--muted)}
+.check input{width:20px;height:20px;min-height:0;margin-top:2px;flex:none}
+.form-msg{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--sage-l);color:#2f4636;display:none}
+.form-msg.show{display:block}
+
+/* Stopka */
+footer{background:var(--ink);color:#d8e3e6;padding:56px 0 28px;font-size:.95rem}
+footer a{color:#fff}
+footer a:hover{color:#f0d9a8}
+.fgrid2{display:grid;gap:28px}
+@media (min-width:800px){.fgrid2{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+footer h3{color:#fff;font-size:1.4rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer li a{display:inline-block;padding:6px 0;min-height:24px}
+.social{display:flex;gap:10px;margin-top:10px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.social svg{width:20px;height:20px}
+.legal{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:.85rem;color:#b9c9cd;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* Dolny pasek na telefonie */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,250,247,.97);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(31,48,56,.25)}
+.mbar .btn{min-height:50px;padding:10px 12px}
+body{padding-bottom:76px}
+@media (min-width:1000px){.mbar{display:none}body{padding-bottom:0}}
+
+/* Dla kogo */
+.who .ico{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin-bottom:16px;background:var(--mist)}
+.who .card:nth-child(2) .ico{background:var(--sage-l)}.who .card:nth-child(3) .ico{background:var(--gold-l)}.who .card:nth-child(4) .ico{background:#ebeff6}
+.who .ico svg{width:36px;height:36px}
+.who h3{font-size:1.45rem}.who p{color:var(--muted);font-size:.98rem;margin:0}
+.expect{margin-top:28px;background:var(--milk);border-radius:var(--r);padding:26px}
+.expect h3{font-size:1.6rem}
+.expect .vlist svg{color:var(--sage-d)}
+
+/* Asystentka */
+.ask-fab{position:fixed;right:14px;bottom:88px;z-index:70;display:none;align-items:center;gap:8px;min-height:48px;padding:10px 16px 10px 12px;border-radius:999px;border:1px solid #e3d1b0;background:#fff;color:var(--ink);font:600 .95rem/1 var(--sans);box-shadow:0 10px 30px -10px rgba(31,48,56,.4);cursor:pointer}
+.ask-fab .av{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 20%,#cfe3ea 60%,#9fc8d6);display:grid;place-items:center;color:var(--blue-d);font:600 1rem/1 var(--serif)}
+.ask-ready .ask-fab{display:inline-flex}
+.ask-open{display:none}
+.js .ask-open{display:inline-flex}
+.ask{position:fixed;z-index:80;right:12px;left:12px;bottom:12px;top:96px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 60px -20px rgba(31,48,56,.45);display:flex;flex-direction:column;overflow:hidden}
+.ask[hidden]{display:none}
+@media (min-width:600px){.ask{left:auto;top:auto;width:390px;height:min(600px,100vh - 140px)}}
+.fab-i{display:none}
+@media (max-width:999px){.ask-fab{width:52px;height:52px;min-height:0;padding:0;justify-content:center;border-radius:50%;right:12px;bottom:84px;background:var(--blue-d,#2c5566);border-color:transparent;color:#fff}.ask-fab .av,.ask-fab .fab-t{display:none}.ask-fab .fab-i{display:block;width:24px;height:24px}}
+@media (min-width:1000px){.ask-fab{bottom:24px;right:24px}.ask{right:24px;bottom:24px}}
+.ask-h{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 18px;background:linear-gradient(135deg,#eef5f7,#f7f1e6);border-bottom:1px solid var(--line)}
+.ask-h .av{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 20%,#cfe3ea 60%,#9fc8d6);display:grid;place-items:center;color:var(--blue-d);font:600 1.3rem/1 var(--serif);flex:none}
+.ask-h b{display:block;font:600 1.25rem/1.1 var(--serif)}
+.ask-h small{color:var(--muted);font-size:.8rem}
+.ask-x{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;cursor:pointer;font-size:1.6rem;line-height:1;color:var(--ink)}
+.ask-x:hover{background:rgba(255,255,255,.7)}
+.ask-note{margin:0;padding:8px 16px;font-size:.78rem;color:#5a420f;background:#fff7e6;border-bottom:1px solid #f0e2c2}
+.ask-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.msg{max-width:88%;padding:11px 14px;border-radius:16px;font-size:.95rem;line-height:1.5}
+.msg p{margin:0 0 .5em}.msg p:last-child{margin:0}
+.msg ul{margin:.3em 0 .5em;padding-left:1.2em}
+.msg.bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:6px;align-self:flex-start}
+.msg.me{background:var(--blue-d);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start}
+.chips button{border:1px solid var(--mist2);background:#fff;color:var(--blue-d);border-radius:999px;padding:8px 12px;font:500 .85rem/1.2 var(--sans);cursor:pointer;min-height:36px}
+.chips button:hover{border-color:var(--blue)}
+.ask-f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.ask-f input{min-height:46px;background:#fff}
+.ask-f button{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--blue-d);color:#fff;cursor:pointer;display:grid;place-items:center}
+.ask-f button svg{width:20px;height:20px}
+@media print{.top{position:static}.mbar,.bubbles,.pause,.ask-fab,.ask{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11 11 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.7 2 2 0 0 1 5 3.5Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11.5" rx="2"/><path d="M2.5 9h19M12 9v11.5M12 9C10 4.5 6 5 6.5 7.5 7 9 12 9 12 9Zm0 0c2-4.5 6-4 5.5-1.5C17 9 12 9 12 9Z"/></g></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 17H10l-5 4v-4H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 5Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></g></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l12-7.5Z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2Z"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H16a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h7.5"/></g></symbol>
+</svg>
+
+<div class="top">
+  <p class="demo-bar" style="margin:0">Projekt koncepcyjny <b>Prosto z AI</b> · nie jest to oficjalna strona</p>
+  <header class="head">
+    <div class="wrap">
+      <a class="logo" href="#start" aria-label="Magia Tlenu dla zdrowia i urody – początek strony"><b>Magia Tlenu</b><span>dla zdrowia i urody</span></a>
+      <nav class="nav" aria-label="Menu główne">
+        <a href="#uslugi">Usługi</a><a href="#dla-kogo">Dla kogo</a><a href="#cennik">Cennik</a><a href="#pierwsza-wizyta">Pierwsza wizyta</a><a href="#vouchery">Vouchery</a><a href="#faq">FAQ</a><a href="#dojazd">Dojazd</a>
+      </nav>
+      <a class="head-tel" href="tel:+48571401420"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>571 401 420</a>
+      <a class="btn btn-p" href="#umow">Umów sesję</a>
+    </div>
+  </header>
+</div>
+
+<main id="tresc">
+<!-- HERO -->
+<section class="hero" id="start" aria-labelledby="h1">
+  <div class="bubbles" aria-hidden="true">
+    <i style="--x:6%;--s:18px;--d:19s;--t:-4s"></i><i style="--x:14%;--s:9px;--d:14s;--t:-9s"></i><i style="--x:27%;--s:26px;--d:23s;--t:-15s"></i><i style="--x:41%;--s:12px;--d:16s;--t:-2s"></i><i style="--x:55%;--s:20px;--d:21s;--t:-11s"></i><i style="--x:66%;--s:8px;--d:13s;--t:-6s"></i><i style="--x:78%;--s:30px;--d:26s;--t:-18s"></i><i style="--x:88%;--s:14px;--d:17s;--t:-8s"></i><i style="--x:95%;--s:10px;--d:15s;--t:-12s"></i>
+  </div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Komora hiperbaryczna · Lublin</span>
+      <h1 id="h1">Magia Tlenu <em>dla zdrowia i urody</em></h1>
+      <p class="lead">Jednoosobowa komora hiperbaryczna i inhalacja wodorem w centrum Lublina. Godzina spokoju, ciszy i oddechu, tylko dla Ciebie.</p>
+      <ul class="facts">
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Pn–pt 10–20 · Sb 10–14</span></li>
+        <li><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+48571401420">571 401 420</a>&nbsp;·&nbsp;<a href="tel:+48602282269">602 282 269</a></li>
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>ul. Staszica 20, Lublin</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-p" href="#umow"><svg aria-hidden="true"><use href="#i-cal"/></svg>Umów sesję</a>
+        <a class="btn btn-g" href="#vouchery"><svg aria-hidden="true"><use href="#i-gift"/></svg>Kup voucher na prezent</a>
+      </div>
+      <button class="pause" id="pause" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Wstrzymaj animacje</span></button>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="float" src="assets/kapsula.svg" width="520" height="400" alt="" decoding="async">
+    </div>
+  </div>
+</section>
+
+<!-- USŁUGI -->
+<section id="uslugi" aria-labelledby="h-uslugi">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Usługi</span>
+      <h2 id="h-uslugi">Chwila dla siebie, na cztery sposoby</h2>
+      <p class="lead">Wybierz to, co Ci odpowiada. Jeśli nie wiesz, od czego zacząć, zadzwoń. Doradzimy i dobierzemy godzinę wizyty.</p>
+    </div>
+    <div class="grid g2 g4">
+      <article class="card svc">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="3" y="12" width="34" height="16" rx="8" fill="#fff" stroke="#3f7489" stroke-width="2"/><rect x="12" y="15.5" width="16" height="7" rx="3.5" fill="#9fc8d6"/><path d="M9 28v4M31 28v4" stroke="#3f7489" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3>Komora hiperbaryczna</h3>
+        <p>Nowoczesna, jednoosobowa komora z ciśnieniem do 1,3 ATA. Sesja trwa 60 minut od osiągnięcia ciśnienia. W tym czasie możesz poczytać, odpocząć albo popracować na laptopie.</p>
+        <p class="from">od <b>115 zł</b> za sesję w pakiecie · pojedyncza 160 zł</p>
+      </article>
+      <article class="card svc">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="13" cy="20" r="8" fill="#fff" stroke="#4a6652" stroke-width="2"/><circle cx="27" cy="20" r="8" fill="#fff" stroke="#4a6652" stroke-width="2"/><text x="20" y="24" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#4a6652">H₂</text></svg></div>
+        <h3>Inhalacja wodorem</h3>
+        <p>Spokojna inhalacja z urządzenia HIM-17, 30 albo 60 minut. Dobra okazja, żeby zwolnić, usiąść wygodnie i po prostu oddychać.</p>
+        <p class="from">od <b>60 zł</b> · 30 minut</p>
+      </article>
+      <article class="card svc">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="11" cy="22" r="6.5" fill="#fff" stroke="#7d6026" stroke-width="2"/><circle cx="29" cy="22" r="6.5" fill="#fff" stroke="#7d6026" stroke-width="2"/><path d="M17.5 21.5q2.5-2 5 0M4.5 21 2 16M35.5 21l2.5-5" stroke="#7d6026" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="20" cy="9" r="2" fill="#c2a067"/><circle cx="25" cy="6" r="1.4" fill="#c2a067"/></svg></div>
+        <h3>Okulary wodorowe</h3>
+        <p>Krótki, 20-minutowy zabieg z okularami wodorowymi<a class="tbc" href="#pytania" title="do potwierdzenia: opis zabiegu" aria-label="do potwierdzenia">*</a>. Dobry dodatek do wizyty albo szybka przerwa w ciągu dnia.</p>
+        <p class="from"><b>40 zł</b> · 20 minut</p>
+      </article>
+      <article class="card svc">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="9" y="8" width="22" height="26" rx="5" fill="#fff" stroke="#3f5f8a" stroke-width="2"/><rect x="13" y="12" width="14" height="7" rx="2" fill="#cdd9ec"/><circle cx="20" cy="27" r="3" fill="none" stroke="#3f5f8a" stroke-width="2"/><path d="M31 15h3v10" stroke="#3f5f8a" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+        <h3>Generator wodoru do domu</h3>
+        <p>Z inhalacji wodorem możesz korzystać również w domu. Wypożycz generator na kilka dni albo na dłużej. Im dłuższy wynajem, tym niższa cena za dzień.</p>
+        <p class="from">od <b>30 zł</b> za dzień · kaucja 1000 zł</p>
+      </article>
+    </div>
+
+    <div class="photos" aria-label="Miejsca na zdjęcia wnętrza">
+      <div class="ph"><div><svg aria-hidden="true"><use href="#i-cam"/></svg>Tu zdjęcie wnętrza od Was<br><small>gabinet z komorą</small></div></div>
+      <div class="ph"><div><svg aria-hidden="true"><use href="#i-cam"/></svg>Tu zdjęcie wnętrza od Was<br><small>strefa wodoru</small></div></div>
+      <div class="ph"><div><svg aria-hidden="true"><use href="#i-cam"/></svg>Tu zdjęcie wnętrza od Was<br><small>wejście / recepcja</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DLA KOGO -->
+<section id="dla-kogo" aria-labelledby="h-dlakogo">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dla kogo</span>
+      <h2 id="h-dlakogo">Godzina tylko dla Ciebie</h2>
+      <p class="lead">Kilka pomysłów, kiedy sesja może być dobrą chwilą dla siebie<a class="tbc" href="#pytania" title="do potwierdzenia: propozycja tekstu" aria-label="do potwierdzenia">*</a>.</p>
+    </div>
+    <div class="grid g2 g4 who">
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="24" cy="8" r="4" fill="none" stroke="#3f7489" stroke-width="2"/><path d="M10 20l7-6 6 4 5-3M17 14l-2 11 7 4v7M15 25l-6 9" fill="none" stroke="#3f7489" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Po treningu</h3><p>Chwila ciszy po treningu, meczu albo zawodach.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 34c-8-5-13-10-13-17a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 7-5 12-13 17Z" fill="none" stroke="#4a6652" stroke-width="2" stroke-linejoin="round"/></svg></div><h3>Dla urody i dobrego samopoczucia</h3><p>Godzina relaksu jako część dbania o siebie.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="7" y="11" width="26" height="16" rx="2" fill="none" stroke="#7d6026" stroke-width="2"/><path d="M4 31h32" stroke="#7d6026" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Gdy brakuje czasu</h3><p>W komorze można poczytać, odpocząć, a nawet popracować na laptopie.</p></article>
+      <article class="card"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" style="width:34px;height:34px;color:#3f5f8a"><use href="#i-gift"/></svg></div><h3>Na prezent</h3><p>Voucher na dowolny pakiet zabiegów: czas tylko dla siebie.</p></article>
+    </div>
+    <div class="expect">
+      <h3>Czego możesz się spodziewać</h3>
+      <ul class="vlist">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Spokojnej godziny w jednoosobowej komorze. Sesja trwa 60 minut od osiągnięcia ciśnienia.</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ciśnienia do 1,3 ATA. Różnica ciśnień jest niemal nieodczuwalna.</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Czasu dla siebie: z książką, z laptopem albo po prostu w ciszy.</li>
+        <li><svg aria-hidden="true"><use href="#i-info"/></svg>Odczucia po sesji są indywidualne.</li>
+      </ul>
+      <button class="btn btn-o ask-open" type="button" hidden>Masz pytania? Zapytaj asystentkę</button>
+    </div>
+  </div>
+</section>
+
+<!-- CENNIK -->
+<section id="cennik" class="alt" aria-labelledby="h-cennik">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cennik</span>
+      <h2 id="h-cennik">Proste ceny, bez niespodzianek</h2>
+      <p class="lead">Przy każdym pakiecie widzisz, ile wychodzi za jedną sesję. Na każdy pakiet możesz też kupić voucher prezentowy.</p>
+    </div>
+    <nav class="tabs" aria-label="Części cennika">
+      <a href="#cennik-komora">Komora hiperbaryczna</a><a href="#cennik-wodor">Wodór</a><a href="#cennik-generator">Wypożyczenie generatora</a>
+    </nav>
+
+    <div class="price-group" id="cennik-komora">
+      <h3>Komora hiperbaryczna <small>sesja 60 min od osiągnięcia ciśnienia 1,3 ATA</small></h3>
+      <p class="price-note">Komora jest jednoosobowa, więc cała sesja jest tylko Twoja.</p>
+      <div class="prices">
+        <div class="pc"><p class="name">Pakiet Start</p><p class="qty">1 sesja</p><p class="amt">160<span>zł</span></p><p class="per">cena pojedynczej sesji</p><a class="btn btn-o" href="#umow" data-pick="Komora: 1 sesja">Umów sesję</a></div>
+        <div class="pc"><p class="name">Pakiet Aktywność</p><p class="qty">5 sesji</p><p class="amt">650<span>zł</span></p><p class="per"><b>130 zł</b> za sesję</p><a class="btn btn-o" href="#umow" data-pick="Komora: pakiet 5 sesji">Wybieram</a></div>
+        <div class="pc"><p class="name">Pakiet Ideał</p><p class="qty">10 sesji</p><p class="amt">1300<span>zł</span></p><p class="per"><b>130 zł</b> za sesję</p><a class="btn btn-o" href="#umow" data-pick="Komora: pakiet 10 sesji">Wybieram</a></div>
+        <div class="pc pop"><span class="badge">Popularny</span><p class="name">Pakiet Zdrowie</p><p class="qty">20 sesji</p><p class="amt">2300<span>zł</span></p><p class="per"><b>115 zł</b> za sesję</p><a class="btn btn-p" href="#umow" data-pick="Komora: pakiet 20 sesji">Wybieram</a></div>
+      </div>
+      <div class="extras">
+        <span><svg aria-hidden="true"><use href="#i-info"/></svg>Maseczka: 5 zł<a class="tbc" href="#pytania" title="do potwierdzenia: czy maseczka jest obowiązkowa" aria-label="do potwierdzenia">*</a></span>
+        <span><svg aria-hidden="true"><use href="#i-gift"/></svg>Voucher prezentowy na dowolny pakiet</span>
+      </div>
+    </div>
+
+    <div class="price-group" id="cennik-wodor">
+      <h3>Inhalacja wodorem HIM-17 <small>zabiegi 30 lub 60 minut</small></h3>
+      <p class="price-note">Pakiety liczone od ceny bazowej 100 zł za 60 minut.</p>
+      <div class="prices">
+        <div class="pc"><p class="name">Na start</p><p class="qty">30 minut</p><p class="amt">60<span>zł</span></p><p class="per">szybki „strzał”</p><a class="btn btn-o" href="#umow" data-pick="Wodór: 30 min">Umów</a></div>
+        <div class="pc"><p class="name">Na start+</p><p class="qty">60 minut</p><p class="amt">100<span>zł</span></p><p class="per">cena bazowa</p><a class="btn btn-o" href="#umow" data-pick="Wodór: 60 min">Umów</a></div>
+        <div class="pc"><p class="name">Pakiet Ideał</p><p class="qty">5 × 60 min</p><p class="amt">400<span>zł</span></p><p class="per"><b>80 zł</b> za zabieg · taniej o 100 zł</p><a class="btn btn-o" href="#umow" data-pick="Wodór: pakiet 5 × 60 min">Wybieram</a></div>
+        <div class="pc pop"><span class="badge">Popularny</span><p class="name">Pakiet Zdrowie</p><p class="qty">10 × 60 min</p><p class="amt">700<span>zł</span></p><p class="per"><b>70 zł</b> za zabieg · taniej o 300 zł</p><a class="btn btn-p" href="#umow" data-pick="Wodór: pakiet 10 × 60 min">Wybieram</a></div>
+        <div class="pc"><p class="name">Okulary wodorowe</p><p class="qty">20 minut</p><p class="amt">40<span>zł</span></p><p class="per">pojedynczy zabieg</p><a class="btn btn-o" href="#umow" data-pick="Okulary wodorowe 20 min">Umów</a></div>
+      </div>
+    </div>
+
+    <div class="price-group" id="cennik-generator">
+      <h3>Wypożyczenie generatora wodoru <small>cena za 1 dzień</small></h3>
+      <p class="price-note">Z inhalacji wodorem możesz korzystać w domu. Kaucja zwrotna: <b>1000 zł</b>.</p>
+      <div class="prices">
+        <div class="pc"><p class="name">Na start</p><p class="qty">do 7 dni</p><p class="amt">40<span>zł / dzień</span></p><p class="per">na próbę</p><a class="btn btn-o" href="#umow" data-pick="Generator: do 7 dni">Zapytaj</a></div>
+        <div class="pc"><p class="name">Na start+</p><p class="qty">powyżej 7 dni</p><p class="amt">35<span>zł / dzień</span></p><p class="per">opłacalny wybór</p><a class="btn btn-o" href="#umow" data-pick="Generator: powyżej 7 dni">Zapytaj</a></div>
+        <div class="pc pop"><span class="badge">Najkorzystniej</span><p class="name">Prawie własny</p><p class="qty">powyżej 29 dni</p><p class="amt">30<span>zł / dzień</span></p><p class="per">najniższa cena za dzień</p><a class="btn btn-p" href="#umow" data-pick="Generator: powyżej 29 dni">Zapytaj</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PIERWSZA WIZYTA -->
+<section id="pierwsza-wizyta" aria-labelledby="h-wizyta">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Pierwszy raz?</span>
+      <h2 id="h-wizyta">Jak wygląda pierwsza wizyta</h2>
+      <p class="lead">Bez stresu i bez pośpiechu. Tak to wygląda krok po kroku.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Zadzwoń</h3><p>Najlepiej telefonicznie: wtedy dopasujemy godzinę wizyty, która najbardziej Ci odpowiada.</p></li>
+      <li><h3>Sprawdź przeciwwskazania</h3><p>Rzuć okiem na krótką listę poniżej. Jeśli masz pytania, chętnie odpowiemy przez telefon.</p></li>
+      <li><h3>Wejdź do komory</h3><p>Komora jest jednoosobowa. Ciśnienie rośnie do 1,3 ATA, a różnica ciśnień jest niemal nieodczuwalna.</p></li>
+      <li><h3>60 minut dla siebie</h3><p>Sesja trwa godzinę od osiągnięcia ciśnienia. Możesz czytać książkę, a nawet wejść z laptopem.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRZECIWWSKAZANIA -->
+<section id="przeciwwskazania" class="alt" aria-labelledby="h-contra">
+  <div class="wrap contra">
+    <div>
+      <span class="eyebrow">Bezpieczeństwo</span>
+      <h2 id="h-contra">Przeciwwskazania</h2>
+      <p class="lead">Do sesji w komorze hiperbarycznej nie zapraszamy osób, u których występuje którekolwiek z tych przeciwwskazań.</p>
+      <div class="doc"><svg aria-hidden="true"><use href="#i-info"/></svg><p style="margin:0">Jeśli któryś punkt Cię dotyczy albo nie masz pewności, przed pierwszą sesją skonsultuj się z lekarzem. Chętnie odpowiemy też na pytania przez telefon.</p></div>
+    </div>
+    <ul>
+      <li>Odma płucna</li>
+      <li>Zapalenie dróg oddechowych</li>
+      <li>Epilepsja</li>
+      <li>Rozsiana choroba nowotworowa</li>
+      <li>Ostre schorzenia ucha</li>
+      <li>Ciąża</li>
+      <li>Rozrusznik serca</li>
+      <li class="wide">Stosowanie leków cytostatyków (doksorubicyna, bleomycyna, cisplatyna) oraz leku Mafenide acetate</li>
+    </ul>
+  </div>
+</section>
+
+<!-- OPINIE: puste miejsca. Po akceptacji wstawić prawdziwe opinie z wizytówki Google (za zgodą firmy). Nie wymyślamy opinii. -->
+<section id="opinie" aria-labelledby="h-opinie">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Opinie</span>
+      <h2 id="h-opinie">Tu pojawią się Wasze opinie</h2>
+      <p class="lead">To miejsce na prawdziwe opinie Waszych klientów z wizytówki Google. Wstawimy je po akceptacji projektu.</p>
+    </div>
+    <div class="reviews">
+      <div class="ph rv-ph"><div><svg aria-hidden="true"><use href="#i-star"/></svg>Tu pojawi się opinia z Google<br><small>prawdziwa opinia klienta</small></div></div>
+      <div class="ph rv-ph"><div><svg aria-hidden="true"><use href="#i-star"/></svg>Tu pojawi się opinia z Google<br><small>prawdziwa opinia klienta</small></div></div>
+      <div class="ph rv-ph"><div><svg aria-hidden="true"><use href="#i-star"/></svg>Tu pojawi się opinia z Google<br><small>prawdziwa opinia klienta</small></div></div>
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Magia+Tlenu+Staszica+20+Lublin" target="_blank" rel="noopener">Zobacz Magię Tlenu w Mapach Google</a></p>
+  </div>
+</section>
+
+<!-- VOUCHERY -->
+<section id="vouchery" class="alt" aria-labelledby="h-voucher" style="background:linear-gradient(180deg,#fbf6ec,#f7f5f0)">
+  <div class="wrap voucher">
+    <div>
+      <span class="season"><svg width="16" height="16" aria-hidden="true"><use href="#i-gift"/></svg>Na święta i nie tylko</span>
+      <h2 id="h-voucher">Podaruj komuś chwilę dla siebie</h2>
+      <p class="lead">Voucher prezentowy możesz kupić na dowolny pakiet zabiegów: od pojedynczej sesji w komorze po pakiet inhalacji wodorem.</p>
+      <ul class="vlist">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Na dowolny pakiet z cennika</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Komora hiperbaryczna, inhalacja wodorem lub okulary wodorowe</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Zapytaj o voucher telefonicznie</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-g" href="#umow" data-pick="Voucher prezentowy"><svg aria-hidden="true"><use href="#i-gift"/></svg>Zamów voucher</a>
+        <a class="btn btn-o" href="tel:+48571401420"><svg aria-hidden="true"><use href="#i-phone"/></svg>571 401 420</a>
+      </div>
+    </div>
+    <svg class="voucher-art" viewBox="0 0 560 340" width="560" height="340" role="img" aria-label="Przykładowa grafika vouchera Magia Tlenu">
+      <defs>
+        <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset=".6" stop-color="#f6efe2"/><stop offset="1" stop-color="#e9f1f2"/></linearGradient>
+        <linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#d8bb82"/><stop offset=".5" stop-color="#f1dfb7"/><stop offset="1" stop-color="#b8904f"/></linearGradient>
+      </defs>
+      <rect x="10" y="10" width="540" height="320" rx="26" fill="url(#vbg)" stroke="url(#vg)" stroke-width="3"/>
+      <rect x="26" y="26" width="508" height="288" rx="16" fill="none" stroke="#c2a067" stroke-width="1" stroke-dasharray="2 6" opacity=".8"/>
+      <rect x="400" y="10" width="34" height="320" fill="url(#vg)" opacity=".9"/>
+      <path d="M380 120q37 30 37 30t37-30q-10 34-37 34t-37-34Z" fill="#c9a96d"/>
+      <circle cx="417" cy="150" r="12" fill="#b8904f"/>
+      <path d="M405 160 390 205l17-9 8 18 2-52ZM429 160l15 45-17-9-8 18-2-52Z" fill="#c9a96d"/>
+      <g fill="#fff" stroke="#9fc8d6" stroke-width="1.5" opacity=".95"><circle cx="70" cy="262" r="16"/><circle cx="104" cy="282" r="7"/><circle cx="352" cy="66" r="11"/><circle cx="330" cy="92" r="5"/><circle cx="490" cy="270" r="13"/></g>
+      <text x="56" y="76" font-family="system-ui,Segoe UI,sans-serif" font-size="14" letter-spacing="5" fill="#7d6026">VOUCHER PODARUNKOWY</text>
+      <text x="54" y="148" font-family="Cormorant,Georgia,serif" font-size="62" font-weight="600" fill="#1f3038">Magia Tlenu</text>
+      <text x="56" y="186" font-family="Cormorant,Georgia,serif" font-size="26" font-style="italic" fill="#4a6652">chwila dla siebie</text>
+      <line x1="56" y1="214" x2="340" y2="214" stroke="#c2a067" stroke-width="1"/>
+      <text x="56" y="244" font-family="system-ui,Segoe UI,sans-serif" font-size="14" fill="#4d5f66">dla: ............................................</text>
+      <text x="140" y="290" font-family="system-ui,Segoe UI,sans-serif" font-size="12" letter-spacing="2" fill="#4d5f66">UL. STASZICA 20 · LUBLIN</text>
+    </svg>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="h-faq">Najczęstsze pytania</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Czy w komorze można czytać książki?</summary><div><p>Tak, można nawet wejść z laptopem. Sesja to godzina, którą możesz wykorzystać tak, jak lubisz.</p></div></details>
+      <details><summary>Czy w komorze jest nieprzyjemne ciśnienie?</summary><div><p>Nie. Różnica ciśnień w komorze jest niemal nieodczuwalna.</p></div></details>
+      <details><summary>Czy komora hiperbaryczna to to samo co normobaryczna?</summary><div><p>Nie, to nie to samo. Nasza komora hiperbaryczna pracuje przy ciśnieniu podwyższonym do 1,3 ATA<a class="tbc" href="#pytania" title="do potwierdzenia: rozwinięcie odpowiedzi" aria-label="do potwierdzenia">*</a>.</p></div></details>
+      <details><summary>Ile trwa jedna sesja w komorze?</summary><div><p>60 minut, liczone od momentu osiągnięcia ciśnienia 1,3 ATA.</p></div></details>
+      <details><summary>Czy w komorze będę z kimś jeszcze?</summary><div><p>Nie. Komora jest jednoosobowa.</p></div></details>
+      <details><summary>Czy mogę korzystać z wodoru w domu?</summary><div><p>Tak. Wypożyczamy generator wodoru: 40 zł za dzień przy wynajmie do 7 dni, 35 zł powyżej 7 dni i 30 zł powyżej 29 dni. Kaucja wynosi 1000 zł.</p></div></details>
+      <details><summary>Czy mogę kupić voucher na prezent?</summary><div><p>Tak, na dowolny pakiet zabiegów. Zapytaj o voucher telefonicznie: <a href="tel:+48571401420">571 401 420</a>.</p></div></details>
+      <details><summary>Jak się umówić?</summary><div><p>Najlepiej telefonicznie: <a href="tel:+48571401420">571 401 420</a> lub <a href="tel:+48602282269">602 282 269</a>. Razem dobierzemy godzinę. Jesteśmy czynni od poniedziałku do piątku w godz. 10–20, w soboty 10–14.</p></div></details>
+    </div>
+    <p style="margin-top:22px"><button class="btn btn-o ask-open" type="button" hidden>Nie ma Twojego pytania? Zapytaj asystentkę</button></p>
+  </div>
+</section>
+
+<!-- DOJAZD -->
+<section id="dojazd" class="alt" aria-labelledby="h-dojazd">
+  <div class="wrap visit">
+    <div>
+      <span class="eyebrow">Dojazd i godziny</span>
+      <h2 id="h-dojazd">Zapraszamy na Staszica</h2>
+      <p class="addr">ul. Stanisława Staszica 20<br>20-081 Lublin</p>
+      <table class="hours">
+        <caption style="text-align:left;font-weight:600;padding-top:14px">Godziny otwarcia</caption>
+        <tr><th scope="row">Poniedziałek – piątek</th><td>10:00 – 20:00</td></tr>
+        <tr><th scope="row">Sobota</th><td>10:00 – 14:00</td></tr>
+        <tr><th scope="row">Niedziela</th><td>nieczynne<a class="tbc" href="#pytania" title="do potwierdzenia" aria-label="do potwierdzenia">*</a></td></tr>
+      </table>
+      <div class="cta">
+        <a class="btn btn-p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Stanis%C5%82awa+Staszica+20%2C+20-081+Lublin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-route"/></svg>Wyznacz trasę</a>
+        <a class="btn btn-o" href="mailto:tlenowamagia.lublin@gmail.com">tlenowamagia.lublin@gmail.com</a>
+      </div>
+    </div>
+    <div class="map-art" aria-hidden="true">
+      <svg viewBox="0 0 560 400" preserveAspectRatio="xMidYMid slice" width="560" height="400">
+        <rect width="560" height="400" fill="#eef3f0"/>
+        <path d="M0 70h560M0 230h560M0 340h560M120 0v400M300 0v400M450 0v400" stroke="#fff" stroke-width="18"/>
+        <path d="M-20 300 600 120" stroke="#fff" stroke-width="26"/>
+        <path d="M-20 300 600 120" stroke="#dfe9ec" stroke-width="2" stroke-dasharray="10 10"/>
+        <rect x="140" y="88" width="140" height="124" rx="10" fill="#e3ece6"/><rect x="320" y="250" width="112" height="72" rx="10" fill="#e6ecef"/><rect x="20" y="88" width="84" height="124" rx="10" fill="#e6ecef"/>
+        <circle cx="388" cy="150" r="60" fill="#dcebe0"/>
+        <g transform="translate(300 230)"><circle r="46" fill="#3f7489" opacity=".12"/><circle r="26" fill="#3f7489" opacity=".18"/><path d="M0 -6c-14 0-24 10-24 23 0 18 24 39 24 39s24-21 24-39C24 4 14-6 0-6Z" transform="translate(0 -46)" fill="#2c5566"/><circle cy="-29" r="8" fill="#fff"/></g>
+        <rect x="318" y="170" width="170" height="40" rx="20" fill="#fff" stroke="#dde6e8"/>
+        <text x="403" y="196" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#1f3038">Staszica 20</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- UMÓW SESJĘ -->
+<section id="umow" aria-labelledby="h-umow">
+  <div class="wrap book">
+    <div>
+      <span class="eyebrow">Umów sesję</span>
+      <h2 id="h-umow">Zadzwoń, a dobierzemy godzinę</h2>
+      <p class="lead">Najszybciej umówisz się telefonicznie. Możesz też wysłać SMS, oddzwonimy.</p>
+      <div class="calls">
+        <a class="call" href="tel:+48571401420"><span class="ci"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>571 401 420</b><small>Zadzwoń</small></span></a>
+        <a class="call" href="tel:+48602282269"><span class="ci"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>602 282 269</b><small>Zadzwoń</small></span></a>
+        <a class="call" href="sms:+48571401420"><span class="ci"><svg aria-hidden="true"><use href="#i-sms"/></svg></span><span><b>Wyślij SMS</b><small>na numer 571 401 420<a class="tbc" href="#pytania" title="do potwierdzenia: na który numer SMS" aria-label="do potwierdzenia">*</a></small></span></a>
+      </div>
+      <p style="color:var(--muted);font-size:.95rem;margin:0">Pn–pt 10:00–20:00 · Sb 10:00–14:00</p>
+    </div>
+    <div class="form-card">
+      <p class="demo-note" role="note"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>Wersja demonstracyjna.</b> Ten formularz pokazuje, jak mogłaby wyglądać prośba o termin. Niczego nie wysyła ani nie zapisuje: dane zostają w Twojej przeglądarce.</span></p>
+      <form id="demo-form" action="#umow" novalidate>
+        <div class="fgrid">
+          <div><label for="f-name">Imię</label><input id="f-name" type="text" autocomplete="given-name"></div>
+          <div><label for="f-tel">Telefon</label><input id="f-tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+          <div class="full"><label for="f-svc">Co Cię interesuje?</label>
+            <select id="f-svc">
+              <option>Komora: 1 sesja</option><option>Komora: pakiet 5 sesji</option><option>Komora: pakiet 10 sesji</option><option>Komora: pakiet 20 sesji</option>
+              <option>Wodór: 30 min</option><option>Wodór: 60 min</option><option>Wodór: pakiet 5 × 60 min</option><option>Wodór: pakiet 10 × 60 min</option><option>Okulary wodorowe 20 min</option>
+              <option>Generator: do 7 dni</option><option>Generator: powyżej 7 dni</option><option>Generator: powyżej 29 dni</option><option>Voucher prezentowy</option>
+            </select></div>
+          <div><label for="f-day">Preferowany dzień</label><input id="f-day" type="date"></div>
+          <div><label for="f-time">Pora dnia</label><select id="f-time"><option>Dowolna</option><option>Przed południem</option><option>Po południu</option><option>Wieczorem (pn–pt)</option></select></div>
+          <div class="full"><label for="f-msg">Wiadomość (opcjonalnie)</label><textarea id="f-msg"></textarea></div>
+                    <div class="full"><button class="btn btn-p" type="submit" style="width:100%">Poproś o termin</button></div>
+        </div>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid2">
+      <div>
+        <h3>Magia Tlenu</h3>
+        <p>dla zdrowia i urody<br>Komora hiperbaryczna i inhalacja wodorem w Lublinie.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/tlenowamagia" target="_blank" rel="noopener" aria-label="Instagram Magia Tlenu"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100070181163556" target="_blank" rel="noopener" aria-label="Facebook Magia Tlenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3H13.5V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4A21 21 0 0 0 14.3 4C12 4 10.5 5.4 10.5 8v2.5H8v3h2.5V21Z"/></svg></a>
+        </div>
+      </div>
+      <div><h3>Adres</h3><p>ul. Stanisława Staszica 20<br>20-081 Lublin</p></div>
+      <div><h3>Kontakt</h3><ul><li><a href="tel:+48571401420">571 401 420</a></li><li><a href="tel:+48602282269">602 282 269</a></li><li><a href="mailto:tlenowamagia.lublin@gmail.com">tlenowamagia.lublin@gmail.com</a></li></ul></div>
+      <div><h3>Godziny</h3><ul><li>Pn–pt 10:00–20:00</li><li>Sb 10:00–14:00</li></ul></div>
+    </div>
+    <div class="legal" id="pytania">
+      <span>© 2026 Magia Tlenu</span>
+      <span>Informacje na stronie nie są poradą medyczną.</span>
+      <span>Projekt koncepcyjny: Prosto z AI · * do potwierdzenia z Magią Tlenu</span>
+    </div>
+  </div>
+</footer>
+
+<button class="ask-fab" id="ask-fab" type="button" aria-haspopup="dialog" aria-controls="ask" aria-label="Zapytaj asystentkę"><span class="av" aria-hidden="true">M</span><svg class="fab-i" aria-hidden="true"><use href="#i-sms"/></svg><span class="fab-t">Zapytaj asystentkę</span></button>
+<div class="ask" id="ask" role="dialog" aria-modal="false" aria-labelledby="ask-title" hidden>
+  <div class="ask-h"><span class="av" aria-hidden="true">M</span><div><b id="ask-title">Asystentka Magii Tlenu</b><small>wirtualna, odpowiada od razu</small></div><button class="ask-x" id="ask-x" type="button" aria-label="Zamknij asystentkę">&times;</button></div>
+  <p class="ask-note">Wersja demonstracyjna: odpowiedzi są przygotowane wcześniej i nic nie jest wysyłane.</p>
+  <div class="ask-log" id="ask-log" aria-live="polite"></div>
+  <form class="ask-f" id="ask-f" action="#" autocomplete="off"><label for="ask-in" class="sr">Twoje pytanie</label><input id="ask-in" type="text" placeholder="Napisz pytanie, np. czy to boli?"><button type="submit" aria-label="Wyślij pytanie"><svg aria-hidden="true"><use href="#i-send"/></svg></button></form>
+</div>
+
+<nav class="mbar" aria-label="Szybki kontakt">
+  <a class="btn btn-o" href="tel:+48571401420" style="background:#fff"><svg aria-hidden="true"><use href="#i-phone"/></svg>Zadzwoń</a>
+  <a class="btn btn-p" href="#umow"><svg aria-hidden="true"><use href="#i-cal"/></svg>Umów sesję</a>
+</nav>
+
+<script>
+(function(){
+  var d=document.documentElement;d.classList.add('js');
+  // Animacje ozdobne startują chwilę po załadowaniu (lżejszy start strony).
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce)addEventListener('load',function(){setTimeout(function(){d.classList.add('go')},1500)});
+  // WCAG 2.2.2: przycisk wstrzymania animacji
+  var b=document.getElementById('pause');
+  b.addEventListener('click',function(){
+    var on=d.classList.toggle('still');
+    b.setAttribute('aria-pressed',on);
+    b.querySelector('span').textContent=on?'Wznów animacje':'Wstrzymaj animacje';
+    b.querySelector('use').setAttribute('href',on?'#i-play':'#i-pause');
+  });
+  // Przyciski z cennika ustawiają wybraną usługę w formularzu
+  var sel=document.getElementById('f-svc');
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-pick')})});
+  // Formularz demonstracyjny: nic nie wysyła (bez fetch, mailto i zapisu)
+  var f=document.getElementById('demo-form'),m=document.getElementById('form-msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    m.textContent='To wersja demonstracyjna, więc nic nie zostało wysłane. W docelowej wersji prośba o termin trafi do Magii Tlenu. Teraz najszybciej: zadzwoń pod 571 401 420.';
+    m.classList.add('show');
+  });
+})();
+</script>
+<script>
+// Asystentka ładuje się po wczytaniu strony, gdy przeglądarka jest wolna (szybszy start).
+addEventListener('load',function(){var go=function(){var s=document.createElement('script');s.src='assets/asystentka.js';document.body.appendChild(s)};'requestIdleCallback' in window?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)});
+</script>
+</body>
+</html>
