@@ -70,6 +70,9 @@ p{margin:0 0 1em}
 .logo small{font:500 .64rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:5px}
 .nav{display:none;gap:24px}
 .nav a{color:var(--soft);text-decoration:none;font-size:.93rem}
+.nav a,.head .btn{white-space:nowrap}
+.head .wrap{width:min(1180px,100% - 40px)}
+@media (max-width:1279px){.nav{gap:16px}.nav a{font-size:.88rem}.head .wrap{gap:16px}.logo small{letter-spacing:.16em}}
 .nav a:hover{color:#fff}
 .head-tel{font-weight:600;text-decoration:none;color:#fff;white-space:nowrap;display:flex;align-items:center;gap:7px;font-size:.98rem;padding:10px 0}
 .head-tel svg{color:var(--teal)}
@@ -98,9 +101,9 @@ p{margin:0 0 1em}
 .gl-on .stage canvas{opacity:1}
 .gl-on .stage .poster{opacity:0}
 @media (max-width:899px){
-  .stage .halo{width:120vw;margin:-60vw 0 0 -60vw;top:31%;transform:none}
+  .stage .halo{width:110vw;margin:-55vw 0 0 -55vw;top:27%;transform:none}
   .stage .beam{left:20%;width:60vw}
-  .stage .poster{left:50%;top:31%;width:150vw}
+  .stage .poster{left:50%;top:27%;width:140vw}
 }
 .hero,.beat{position:relative;z-index:1}
 .hero{margin-top:calc(var(--vh) * -1)}
@@ -131,7 +134,16 @@ p{margin:0 0 1em}
 .go .cue i{animation:cue 2.6s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 @media (max-width:899px){
-  .hero{align-items:flex-end;padding:calc(var(--vh) * .5) 0 96px}
+  .hero{align-items:flex-end;padding:calc(var(--vh) * .4) 0 40px}
+  .hero-txt{display:flex;flex-direction:column;align-items:flex-start}
+  .hero .eyebrow{margin-bottom:12px}
+  .hero h1{font-size:clamp(3rem,2.2rem + 5vw,4.4rem)}
+  .hero h1 em{margin-top:12px}
+  .hero .lead{font-size:1.04rem;line-height:1.55;margin:12px 0 18px}
+  .hero .cta{order:1;margin-bottom:18px}
+  .hero .facts{order:2;gap:8px;margin-bottom:0}
+  .hero .facts li{padding:7px 12px;font-size:.88rem}
+  .hero-foot{order:3;margin-top:24px}
   .hero::before{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(180deg,rgba(6,20,33,0),rgba(6,20,33,.78) 26%,rgba(6,20,33,.94));z-index:-1}
   .cue{display:none}
   .spec{gap:20px}
@@ -309,8 +321,15 @@ footer li a{display:inline-block;padding:6px 0;min-height:24px}
 /* Dolny pasek na telefonie */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(4,13,23,.94);border-top:1px solid var(--line)}
 .mbar .btn{min-height:50px;padding:10px 12px}
-body{padding-bottom:76px}
-@media (min-width:1060px){.mbar{display:none}body{padding-bottom:0}}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+@media (min-width:1060px){.mbar{display:none}body{padding-bottom:0}:root{--wrap:min(1180px,100% - 176px)}}
+/* Telefon: pasek z CTA chowa się, dopóki widać przyciski w pierwszym ekranie (nic nie zasłania tekstu hero).
+   Przycisk czatu siedzi w prawym rogu paska, a nie nad treścią. */
+@media (max-width:1059px){
+  .ask-ready .mbar{padding-right:74px}
+  .js .mbar,.js .ask-fab{visibility:hidden;transform:translateY(calc(100% + 30px));transition:transform .35s ease,visibility 0s linear .35s}
+  .bar-on .mbar,.bar-on .ask-fab{visibility:visible;transform:none;transition:transform .35s ease}
+}
 
 /* Pojawianie się sekcji przy przewijaniu */
 .reveal .rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -329,8 +348,12 @@ body{padding-bottom:76px}
 .ask[hidden]{display:none}
 @media (min-width:600px){.ask{left:auto;top:auto;width:390px;height:min(600px,100vh - 140px)}}
 .fab-i{display:none}
-@media (max-width:1059px){.ask-fab{width:52px;height:52px;min-height:0;padding:0;justify-content:center;border-radius:50%;right:12px;bottom:84px;background:linear-gradient(180deg,#fff,#cdeeea);border-color:transparent;color:#04202a}.ask-fab .av,.ask-fab .fab-t{display:none}.ask-fab .fab-i{display:block;width:24px;height:24px}}
-@media (min-width:1060px){.ask-fab{bottom:24px;right:24px}.ask{right:24px;bottom:24px}}
+/* Czat jako okrągła ikona: na telefonie w pasku na dole, na komputerze w prawym marginesie (poza kolumną treści). */
+.ask-fab{width:52px;height:52px;min-height:0;padding:0;justify-content:center;border-radius:50%;color:var(--teal)}
+.ask-fab .av,.ask-fab .fab-t{display:none}
+.ask-fab .fab-i{display:block;width:24px;height:24px}
+@media (max-width:1059px){.ask-fab{width:50px;height:50px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:61;box-shadow:none;background:rgba(255,255,255,.05)}}
+@media (min-width:1060px){.ask-fab{bottom:24px;right:20px}.ask{right:24px;bottom:24px}}
 .ask-h{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 18px;background:linear-gradient(135deg,#10324a,#0a1d2f);border-bottom:1px solid var(--line)}
 .ask-h .av{width:40px;height:40px;font-size:1.3rem}
 .ask-h b{display:block;font:600 1.25rem/1.1 var(--serif);color:#fff}
@@ -794,7 +817,7 @@ body{padding-bottom:76px}
   </div>
 </footer>
 
-<button class="ask-fab" id="ask-fab" type="button" aria-haspopup="dialog" aria-controls="ask" aria-label="Zapytaj asystentkę"><span class="av" aria-hidden="true">M</span><svg class="fab-i" aria-hidden="true"><use href="#i-sms"/></svg><span class="fab-t">Zapytaj asystentkę</span></button>
+<button class="ask-fab" id="ask-fab" type="button" title="Zapytaj asystentkę" aria-haspopup="dialog" aria-controls="ask" aria-label="Zapytaj asystentkę"><span class="av" aria-hidden="true">M</span><svg class="fab-i" aria-hidden="true"><use href="#i-sms"/></svg><span class="fab-t">Zapytaj asystentkę</span></button>
 <div class="ask" id="ask" role="dialog" aria-modal="false" aria-labelledby="ask-title" hidden>
   <div class="ask-h"><span class="av" aria-hidden="true">M</span><div><b id="ask-title">Asystentka Magii Tlenu</b><small>wirtualna, odpowiada od razu</small></div><button class="ask-x" id="ask-x" type="button" aria-label="Zamknij asystentkę">&times;</button></div>
   <p class="ask-note">Wersja demonstracyjna: odpowiedzi są przygotowane wcześniej i nic nie jest wysyłane.</p>
@@ -830,6 +853,11 @@ body{padding-bottom:76px}
   // Przyciski z cennika ustawiają wybraną usługę w formularzu
   var sel=document.getElementById('f-svc');
   document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.getAttribute('data-pick')})});
+  // Telefon: pasek „Zadzwoń / Umów sesję” i czat pokazują się, gdy przyciski z pierwszego ekranu znikną z widoku.
+  var heroCta=document.querySelector('.hero .cta');
+  if(heroCta&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(en){d.classList.toggle('bar-on',en[0].intersectionRatio<.6)},{threshold:[0,.6]}).observe(heroCta);
+  }else d.classList.add('bar-on');
   // Formularz demonstracyjny: nic nie wysyła (bez fetch, mailto i zapisu)
   var f=document.getElementById('demo-form'),m=document.getElementById('form-msg');
   f.addEventListener('submit',function(e){
@@ -1115,7 +1143,7 @@ body{padding-bottom:76px}
     var dist = cur.d * fit * (mobile ? 0.92 : 1);
     var tgt = [0, -0.25, 0];
     var eye = [tgt[0] + Math.sin(yaw) * Math.cos(pitch) * dist, tgt[1] + Math.sin(pitch) * dist, tgt[2] + Math.cos(yaw) * Math.cos(pitch) * dist];
-    var sx = posterMode ? 0 : (mobile ? 0 : cur.sx), sy = posterMode ? 0 : (mobile ? 0.36 : 0.02);
+    var sx = posterMode ? 0 : (mobile ? 0 : cur.sx), sy = posterMode ? 0 : (mobile ? 0.44 : 0.02);
     var vp = mul(persp(0.5, asp, 0.5, 80, sx, sy), look(eye, tgt));
     var bob = Math.sin(tt * 0.6) * 0.035 * idle;
     if (halo && Math.abs(sx - haloX) > 0.002) { haloX = sx; halo.style.transform = 'translate3d(' + (sx * 50).toFixed(2) + 'vw,0,0)'; }
